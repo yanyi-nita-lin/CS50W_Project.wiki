@@ -1,0 +1,26 @@
+Week 3
+Date: 11/8/2018 15:30-17:30
+Location: Monash Caulfield Library Discussion Room 5
+Participants: Nita, Sharon, Kenny, Emma, Amanda
+Topic: Version Control (Git and GitHub)
+
+***
+Week 4
+Date: 18/8/2018 15:30-17:30
+Location: Monash Caulfield Library Discussion Room 5
+Participants: Nita, Kenny, Tracy, Sharon, Amanda, Tom
+Topic: HTML and CSS
+***
+Week 5
+Date: 25/8/2018 15:30-17:30
+Location: Monash Caulfield Library Discussion Room 7
+Participants: 
+Topic: javascript, jQuery, jQuery UI
+Task: To do list / Web form
+***
+Week 6
+Date: 1/9/2018 15:30-17:30
+Location: Monash Caulfield Library Discussion Room 7
+Participants: 
+Topic: javascript, jQuery, jQuery UI (Validation)
+Task: Login / Web form
