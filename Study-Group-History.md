@@ -21,6 +21,13 @@
 ## Week 6
 * Date: 1/9/2018 15:30-17:30
 * Location: Monash Caulfield Library Discussion Room 5
-* Participants: 
+* Participants: Nita, Kenny, Tom
 * Topic: javascript, jQuery, jQuery UI (Validation)
 * Task: Login / Web form
+***
+## Week 7
+* Date: 8/9/2018 18:00-20:00
+* Location: Monash Caulfield Library Discussion Room 7
+* Participants: 
+* Topic:
+* Task: 
