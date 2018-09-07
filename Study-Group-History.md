@@ -29,5 +29,5 @@
 * Date: 8/9/2018 18:00-20:00
 * Location: Monash Caulfield Library Discussion Room 7
 * Participants: 
-* Topic: database
-* Task: 
+* Topic: Review and optimise
+* Task: Review and optimise previous task functions
