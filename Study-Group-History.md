@@ -29,5 +29,5 @@
 * Date: 8/9/2018 18:00-20:00
 * Location: Monash Caulfield Library Discussion Room 7
 * Participants: 
-* Topic: Review and optimise
+* Topic: Review and optimise (UI, RWD, etc) 
 * Task: Review and optimise previous task functions
