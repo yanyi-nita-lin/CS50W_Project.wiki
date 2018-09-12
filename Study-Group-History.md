@@ -28,7 +28,7 @@
 ## Week 7
 * Date: 8/9/2018 18:00-20:00
 * Location: Monash Caulfield Library Discussion Room 7
-* Participants: 
+* Participants: Nita, Tracy, Tom, Kenny
 * Topic: Review and optimise (UI, RWD, etc) 
 * Task: Review and optimise previous task functions
 * Leetcode: Top 100 Liked Questions #1, 20, 21
