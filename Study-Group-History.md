@@ -32,3 +32,12 @@
 * Topic: Review and optimise (UI, RWD, etc) 
 * Task: Review and optimise previous task functions
 * Leetcode: Top 100 Liked Questions #1, 20, 21
+## Week 8
+* Date: 16/9/2018 15:30-17:30
+* Location: Monash Caulfield Library Discussion Room 3
+* Participants: 
+* Topic: HTTP request (jQuery Ajax)
+* Task: https://notfalse.net/30/jquery-ajax
+* Leetcode: Top 100 Liked Questions #35, 53, 70
+
+
