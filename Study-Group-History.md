@@ -38,7 +38,6 @@
 * Location: Monash Caulfield Library Discussion Room 3
 * Participants: 
 * Topic: HTTP request (jQuery Ajax)
-* Task: https://notfalse.net/30/jquery-ajax
 * Leetcode: Top 100 Liked Questions #35, 53, 70
 
 
